@@ -1,0 +1,41 @@
+{
+  "name": "hotel-cms-test",
+  "module": "index.test.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:verbose": "vitest run --reporter=verbose",
+    "dev": "nodemon --watch src --ext ts --exec \"node src/index.ts\"",
+    "migrate": "npx prisma migrate dev",
+    "studio": "npx prisma studio --config ./prisma.config.ts",
+    "db:pull": "npx prisma db pull",
+    "generate": "npx prisma generate"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.2.0",
+    "@types/pg": "^8.16.0",
+    "prisma": "^7.4.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.3.0",
+    "@prisma/client": "^7.4.0",
+    "@types/cookie-parser": "^1.4.10",
+    "@types/jsonwebtoken": "^9.0.10",
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "nodemon": "^3.1.11",
+    "pg": "^8.18.0",
+    "vitest": "^4.0.17",
+    "zod": "^4.3.6"
+  }
+}
